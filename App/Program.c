@@ -763,7 +763,7 @@ __INLINE uint8_t Program_set_dout_debug(uint16_t douts)
     return 0;
 }
 
-#define PWM_REMOTE_MAX_PERCENT (1000)
+#define PWM_REMOTE_MAX_PERCENT (880)
 #define PWM_REMOTE_MIN_PERCENT (0)
 __INLINE uint8_t Program_set_pwm_debug(uint8_t channel_IDx, uint16_t pwm1000Perc)
 {
@@ -1199,7 +1199,7 @@ __STATIC_INLINE void Program_pwmOutsControl(bsp_pwm_outs_group_typedef group, ui
 
 __STATIC_INLINE void Program_pwmInit()
 {
-    bsp_pwm_set_tim(bsp_pwm_tim_mode_up_down, 133, BSP_PWM_POSITIVE_POLARITY);
+    bsp_pwm_set_tim(bsp_pwm_tim_mode_up_down, 600, BSP_PWM_POSITIVE_POLARITY);
 
 
     switch (program.setup.PWM_freq)
